@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width , initial-scale=1.0"/>
+        <title>Dhanushkumar Profile</title>
+        <style>
+            body{
+                background-image: url(image/ales-nesetril-Im7lZjxeLhg-unsplash.jpg);
+                background-position: cover;
+                background-size: cover;
+            }
+            .intro{
+                margin-left: 100px;
+            }
+            .intro h1{
+                color: white;
+                text-align: center;
+                text-shadow: 1px 1px orange;
+                margin-top: 30px;
+            }
+            .intro p{
+                color: white;
+                text-align: center;
+            }
+            .social_media{
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .social_media img{
+                height: 30px;
+                width: 30px;
+                margin: 20px;
+                cursor: pointer;
+            }
+            .menu{
+                height: 30px;
+                width: 40px;
+                position: absolute;
+                left: 20px;
+                top: 20px;
+                cursor: pointer;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-around;
+                align-items: center;
+            }
+            a{
+                text-decoration: none;
+            }
+            .menu_list{
+                display: none;
+                flex-direction: column;
+                justify-content: space-around;
+                position: absolute;
+                top: 70px;
+                margin-left: 37px;
+                height: 500px;
+            }
+            .list{
+                color: white;
+                background-color: rgb(88, 207, 228);
+                width: 140px;
+                height: 60px;
+                z-index: 3;
+                transition-delay: 4ms;
+            }
+            .box_arrow{
+                display: flex;
+                align-items: center;
+                width: fit-content;
+                cursor: pointer;
+            }
+            .arrow_head{
+                background-color: rgb(88, 207, 228);
+                width: 50px;
+                height: 50px;
+                margin-left: -1px;
+                transform: rotate(45deg);
+                position: absolute;
+                left: 120px;
+                z-index: 2;
+                transition-delay: 4ms;
+            }
+            .list h3{
+                margin-left: 25px;
+                font-size: 18px;
+                text-shadow: 2px 2px rgba(43, 42, 42, 0.651);
+            }
+            .line{
+                border-top: 2px solid white;
+                width: 25px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="menu" id="menu">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+        <div class="intro">
+            <h1 >
+                Hi! I'm  DHANUSHKUMAR K
+            </h1>
+            <p>
+                I’m a Computer Engineering student with a strong passion for coding and software development. <br>
+                My journey in the computer field began in 2022, and since then I’ve been consistently learning, <br>
+                building projects, and improving my skills to prepare myself for future opportunities in technology. 
+            </p>
+        </div>
+        <div class="social_media">
+            <a href="https://www.linkedin.com/in/K-Dhanush1/">
+                <img src="image/linkedin.png">
+            </a>
+            <a href="https://github.com/Dhanushk2005">
+                <img src="image/github.png">
+            </a>
+            <a href="https://leetcode.com/u/Dhanushkumark123/">
+                <img src="image/leetCode.png">
+            </a>
+        </div>
+        <div class="menu_list" id="menu_list">
+            <a href="profile.html">
+                <div class="box_arrow">
+                    <div class = "list" id="profile">
+                        <h3>My Profile</h3>
+                    </div>
+                    <div class="arrow_head"></div>
+                </div>
+            </a>
+
+            
+            <a href="Education.html">
+                <div class="box_arrow">
+                    <div class = "list" id="education">
+                        <h3>My Education</h3>
+                    </div>
+                    <div class="arrow_head"></div>
+                </div>
+            </a>
+
+
+            <a href="Projects.html">
+                <div class="box_arrow">
+                    <div class = "list" id="projects">
+                        <h3>My Projects</h3>
+                    </div>
+                    <div class="arrow_head"></div>
+                </div>
+            </a>
+
+
+            <a href="contact.html">
+                <div class="box_arrow">
+                    <div class = "list" id="contact">
+                        <h3>My Contact</h3>
+                    </div>
+                    <div class="arrow_head"></div>
+                </div>
+            </a>
+        </div>
+
+        <script src="portfolio.js">
+        </script>
+    </body>
+</html>

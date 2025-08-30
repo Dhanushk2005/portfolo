@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="e">
+    <head>
+        <meta name="viewport" content="width=device-width , initial-scale=1.0"/>
+        <title>My profile</title>
+        <style>
+            .skill_set{
+                margin-top: 300px;
+                text-align: center;
+            }
+            
+            .skill_set h1{
+                text-align: center;
+            }
+            .skill{
+                margin: 40px auto;
+                width: 70%;
+                background-image: linear-gradient(to right , violet , rgba(217, 162, 228, 0.808) , rgb(113, 173, 243));
+                animation-name: image_motion;
+                animation-timeline: view();
+            }
+            
+            .skill h2{
+                font-size: 50px;
+                text-shadow: 2px 2px black;
+                color: 
+            }
+
+            .skill img{
+                padding: 30px;
+                height: 300px;
+                width: 70%;
+            }
+            .skill video{
+                margin-top: 30px;
+                margin-bottom: -4px;
+                height: 300px;
+                width: 70%;
+            }
+            @keyframes image_motion{
+                0%{
+                    opacity: 0;
+                    transform: scale(0);
+                }
+                50%{
+                    opacity: 1;
+                    transform: scale(1);
+                }
+                100%{
+                    opacity: 0;
+                    transform: scale(0);
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>Hei!!</h1>
+            <h1> I'm Dhanushkumar </h1>
+        </div>
+        <div class="skill_set">
+            <h1>Skill Sets</h1>
+            <div class="skill">
+                <h2>Programming</h2>
+                <video autoplay muted loop playsinline src="https://videos.pexels.com/video-files/7534239/7534239-hd_1920_1080_25fps.mp4">
+            </div>
+            <div class="skill">
+                <h2 style="padding-right: 200px;">Data Structure</h2>
+                <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/Data_structure_interview_questions.jpg" alt="Data_structure">
+                
+            </div>
+            <div class="skill">
+                <h2 style="padding-left: 200px;">Algorithms</h2>
+                <img src="https://media.istockphoto.com/id/966248982/photo/robot-with-education-hud.jpg?s=612x612&w=0&k=20&c=9eoZYRXNZsuU3edU87PksxN4Us-c9rB6IR7U_IGZ-U8=" alt="Algorithms">
+            </div>
+            <div class="skill">
+                <h2 style="padding-right: 200px;">SQL</h2>
+                <img src="https://media.istockphoto.com/id/1809659600/photo/modern-data-technology-center-server-racks-in-dark-room-with-vfx-visualization-concept-of.jpg?s=612x612&w=0&k=20&c=NXgxaKO42ojenr36s2bzRMxpm8JmOyItPq3ZVkdJsi0=" alt="sql image">
+                
+            </div>
+            <div class="skill">
+                <h2 style="padding-left: 200px;">HTML , CSS , Java Script (DOM)</h2>
+                <img src="image/web dev.jpg" alt="Html">
+            </div>
+        </div>
+        <div>
+
+        </div>
+        <div>
+
+        </div>
+    </body>
+</html>
